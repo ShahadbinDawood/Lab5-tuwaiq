@@ -1,0 +1,10 @@
+package com.example.q2lab5.ApiRespond;
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+
+@Data
+@AllArgsConstructor
+public class ApiRespond {
+    private String message;
+}
